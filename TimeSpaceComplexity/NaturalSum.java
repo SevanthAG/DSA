@@ -13,6 +13,7 @@ public class NaturalSum {
         // for (int i = 1; i <= n; i++) {
         //     sum += i;
         // }
+        
         // Approch 2: 
         // int i = 1;
         // int j = n;
