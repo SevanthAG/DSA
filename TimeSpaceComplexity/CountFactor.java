@@ -6,14 +6,20 @@ public class CountFactor {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        int n = sc.nextInt();
+        long n = sc.nextLong();
 
-        int count = 0;
-        for (int i = 1; i <= n; i++) {
+        long count = 0;
+        for (long i = 1; i <= n / i; i++) {
             if (n % i == 0) {
-                count++;
+                long j = n / i;
+                if (i == j) {
+                    count++;
+                } else {
+                    count += 2;
+                }
             }
         }
+
         System.out.println(count);
         sc.close();
     }
