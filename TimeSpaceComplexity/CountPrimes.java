@@ -6,14 +6,19 @@ public class CountPrimes {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        int n = sc.nextInt();
+        long n = sc.nextLong();
 
         int factorCount = 0;
-        for (int i = 1; i <= n; i++) {
+        for (long i = 1; i <= n; i++) {
             int count = 0;
-            for (int j = 1; j <= i; j++) {
+            for (long j = 1; j <= i / j; j++) {
                 if (i % j == 0) {
-                    count++;
+                    long k = i / j;
+                    if (j != k) {
+                        count += 2;
+                    } else {
+                        count++;
+                    }
                 }
             }
 
@@ -23,5 +28,6 @@ public class CountPrimes {
         }
 
         System.out.println(factorCount);
+        sc.close();
     }
 }
